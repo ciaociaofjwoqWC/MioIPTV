@@ -13,7 +13,7 @@
     "https://d3k8wzt41aflvx.cloudfront.net/RAI1/Live.m3u8",
     "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=2606803&output=7&forceUserAgent=rainet/4.0.5",
     "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_uno/live.livx/playlist.m3u8",
-    "http://team-tv.co:81/rai1/index.m3u8"
+    "http://edge02.cdn.omxx.net/live/it/it/unit/rai-1/index.m3u8"
    ]
   },
   {
@@ -28,6 +28,7 @@
     "http://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=raiplayappletv",
     "https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8",
     "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=308718&output=7&forceUserAgent=rainet/4.0.5",
+    "http://edge02.cdn.omxx.net/live/it/it/unit/rai-2/index.m3u8",
     "http://team-tv.co:81/rai2/index.m3u8"
    ]
   },
@@ -47,7 +48,7 @@
     "https://tgrfriuli-live.akamaized.net/hls/live/2025564/tgrfriuli/tgrfriuli/playlist.m3u8",
     "https://tgrbolzano-live.akamaized.net/hls/live/2025560/tgrbolzano/tgrbolzano/playlist.m3u8",
     "https://tgrtrento-live.akamaized.net/hls/live/2025575/tgrtrento/tgrtrento/playlist.m3u8",
-    "http://team-tv.co:81/rai3/index.m3u8"
+    "http://edge02.cdn.omxx.net/live/it/it/unit/rai-3/index.m3u8"
    ]
   },
   {
@@ -296,6 +297,7 @@
    "urls": [
     "https://amg16146-wbdi-amg16146c2-samsung-it-1835.playouts.now.amagi.tv/playlist/amg16146-warnerbrosdiscoveryitalia-realtime-samsungit/playlist.m3u8",
     "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8",
+    "http://edge02.cdn.omxx.net/live/it/it/unit/real-time/index.m3u8",
     "http://102.129.186.182:81/realtime/index.m3u8"
    ]
   },
